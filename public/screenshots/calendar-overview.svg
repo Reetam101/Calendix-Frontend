@@ -1,0 +1,83 @@
+<svg width="1440" height="900" viewBox="0 0 1440 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1440" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FBFF"/>
+      <stop offset="1" stop-color="#F3F8F4"/>
+    </linearGradient>
+    <linearGradient id="eventA" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0F766E"/>
+      <stop offset="1" stop-color="#155E75"/>
+    </linearGradient>
+    <linearGradient id="eventB" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="eventC" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#9333EA"/>
+      <stop offset="1" stop-color="#7E22CE"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1440" height="900" rx="26" fill="url(#bg)"/>
+  <rect x="34" y="34" width="1372" height="832" rx="20" fill="white" stroke="#E5E7EB"/>
+
+  <rect x="72" y="80" width="176" height="22" rx="8" fill="#111827"/>
+  <rect x="72" y="114" width="230" height="12" rx="6" fill="#D1D5DB"/>
+
+  <rect x="1118" y="78" width="96" height="36" rx="12" fill="#F3F4F6"/>
+  <rect x="1226" y="78" width="142" height="36" rx="12" fill="#111827"/>
+
+  <rect x="72" y="162" width="1296" height="1" fill="#E5E7EB"/>
+
+  <rect x="72" y="196" width="1296" height="620" rx="14" fill="#FCFDFF" stroke="#E5E7EB"/>
+
+  <g fill="#6B7280" font-family="Arial, sans-serif" font-size="18" font-weight="700">
+    <text x="128" y="238">Mon</text>
+    <text x="312" y="238">Tue</text>
+    <text x="496" y="238">Wed</text>
+    <text x="680" y="238">Thu</text>
+    <text x="864" y="238">Fri</text>
+    <text x="1048" y="238">Sat</text>
+    <text x="1232" y="238">Sun</text>
+  </g>
+
+  <g stroke="#E5E7EB">
+    <line x1="72" y1="258" x2="1368" y2="258"/>
+    <line x1="72" y1="368" x2="1368" y2="368"/>
+    <line x1="72" y1="478" x2="1368" y2="478"/>
+    <line x1="72" y1="588" x2="1368" y2="588"/>
+    <line x1="72" y1="698" x2="1368" y2="698"/>
+    <line x1="72" y1="816" x2="1368" y2="816"/>
+
+    <line x1="257" y1="196" x2="257" y2="816"/>
+    <line x1="442" y1="196" x2="442" y2="816"/>
+    <line x1="627" y1="196" x2="627" y2="816"/>
+    <line x1="812" y1="196" x2="812" y2="816"/>
+    <line x1="997" y1="196" x2="997" y2="816"/>
+    <line x1="1182" y1="196" x2="1182" y2="816"/>
+  </g>
+
+  <g fill="#9CA3AF" font-family="Arial, sans-serif" font-size="13" font-weight="700">
+    <text x="86" y="286">1</text>
+    <text x="271" y="286">2</text>
+    <text x="456" y="286">3</text>
+    <text x="641" y="286">4</text>
+    <text x="826" y="286">5</text>
+    <text x="1011" y="286">6</text>
+    <text x="1196" y="286">7</text>
+  </g>
+
+  <rect x="640" y="300" width="160" height="28" rx="8" fill="url(#eventA)"/>
+  <rect x="270" y="420" width="150" height="28" rx="8" fill="url(#eventB)"/>
+  <rect x="1010" y="530" width="150" height="28" rx="8" fill="url(#eventC)"/>
+  <rect x="1020" y="640" width="140" height="28" rx="8" fill="url(#eventA)"/>
+  <rect x="830" y="750" width="150" height="28" rx="8" fill="url(#eventB)"/>
+
+  <g fill="white" font-family="Arial, sans-serif" font-size="12" font-weight="700">
+    <text x="650" y="319">Product Review</text>
+    <text x="280" y="439">Team Sync</text>
+    <text x="1020" y="549">Design Sprint</text>
+    <text x="1030" y="659">Roadmap Call</text>
+    <text x="840" y="769">Client Demo</text>
+  </g>
+</svg>

@@ -1,0 +1,74 @@
+<svg width="1440" height="900" viewBox="0 0 1440 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1440" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FBF8"/>
+      <stop offset="1" stop-color="#F9FAFF"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1440" height="900" rx="26" fill="url(#bg)"/>
+  <rect x="34" y="34" width="1372" height="832" rx="20" fill="white" stroke="#E5E7EB"/>
+
+  <rect x="72" y="82" width="260" height="22" rx="8" fill="#111827"/>
+  <rect x="72" y="114" width="360" height="12" rx="6" fill="#D1D5DB"/>
+
+  <rect x="72" y="156" width="320" height="680" rx="16" fill="#FAFBFF" stroke="#E5E7EB"/>
+  <rect x="424" y="156" width="944" height="680" rx="16" fill="#FCFDFF" stroke="#E5E7EB"/>
+
+  <rect x="96" y="190" width="120" height="12" rx="6" fill="#9CA3AF"/>
+  <rect x="96" y="218" width="272" height="1" fill="#E5E7EB"/>
+
+  <rect x="96" y="244" width="272" height="86" rx="12" fill="white" stroke="#E5E7EB"/>
+  <rect x="96" y="342" width="272" height="86" rx="12" fill="white" stroke="#E5E7EB"/>
+  <rect x="96" y="440" width="272" height="86" rx="12" fill="white" stroke="#E5E7EB"/>
+
+  <circle cx="126" cy="273" r="14" fill="#10B981"/>
+  <circle cx="126" cy="371" r="14" fill="#3B82F6"/>
+  <circle cx="126" cy="469" r="14" fill="#8B5CF6"/>
+
+  <g fill="#111827" font-family="Arial, sans-serif" font-size="13" font-weight="700">
+    <text x="150" y="269">Alex Rivera</text>
+    <text x="150" y="367">Mina Patel</text>
+    <text x="150" y="465">Jordan Kim</text>
+  </g>
+
+  <g fill="#6B7280" font-family="Arial, sans-serif" font-size="12" font-weight="700">
+    <text x="150" y="287">Product, 5 events today</text>
+    <text x="150" y="385">Engineering, 4 events today</text>
+    <text x="150" y="483">Design, 3 events today</text>
+  </g>
+
+  <rect x="452" y="190" width="888" height="12" rx="6" fill="#9CA3AF"/>
+  <rect x="452" y="218" width="888" height="1" fill="#E5E7EB"/>
+
+  <rect x="452" y="248" width="888" height="96" rx="14" fill="white" stroke="#E5E7EB"/>
+  <rect x="452" y="360" width="888" height="96" rx="14" fill="white" stroke="#E5E7EB"/>
+  <rect x="452" y="472" width="888" height="96" rx="14" fill="white" stroke="#E5E7EB"/>
+  <rect x="452" y="584" width="888" height="96" rx="14" fill="white" stroke="#E5E7EB"/>
+
+  <rect x="476" y="280" width="80" height="32" rx="10" fill="#E0F2FE"/>
+  <rect x="476" y="392" width="80" height="32" rx="10" fill="#DCFCE7"/>
+  <rect x="476" y="504" width="80" height="32" rx="10" fill="#F3E8FF"/>
+  <rect x="476" y="616" width="80" height="32" rx="10" fill="#FEE2E2"/>
+
+  <g fill="#1F2937" font-family="Arial, sans-serif" font-size="12" font-weight="700">
+    <text x="492" y="301">09:30</text>
+    <text x="492" y="413">11:00</text>
+    <text x="492" y="525">14:00</text>
+    <text x="492" y="637">16:30</text>
+  </g>
+
+  <g fill="#111827" font-family="Arial, sans-serif" font-size="14" font-weight="700">
+    <text x="580" y="297">Roadmap sync with engineering</text>
+    <text x="580" y="409">Sprint planning and estimates</text>
+    <text x="580" y="521">Design system quality review</text>
+    <text x="580" y="633">Client rollout checkpoint</text>
+  </g>
+
+  <g fill="#6B7280" font-family="Arial, sans-serif" font-size="12" font-weight="700">
+    <text x="580" y="316">Owner: Alex Rivera • Room: Atlas A</text>
+    <text x="580" y="428">Owner: Mina Patel • Room: Atlas B</text>
+    <text x="580" y="540">Owner: Jordan Kim • Room: Atlas C</text>
+    <text x="580" y="652">Owner: Alex Rivera • Room: Atlas A</text>
+  </g>
+</svg>
